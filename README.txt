@@ -11,6 +11,10 @@ Customer churn occurs when customers discontinue a company's services. Predictin
 
 This project uses the IBM Telco Customer Churn dataset to build and compare multiple machine learning models and provide an interactive prediction dashboard using Streamlit.
 
+## Dashboard Preview
+
+![Customer Intelligence Dashboard](screenshots/dashboard.png)
+
 ## Key Features
 
 - **Customer Churn Prediction:** Estimate the probability that a customer will churn.
