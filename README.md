@@ -1,4 +1,5 @@
 # Customer Intelligence Dashboard
+
 ### AI-Powered Customer Churn Prediction and Risk Analytics
 
 A machine learning application that predicts customer churn using multiple classification algorithms. It provides an interactive dashboard to explore model performance, estimate customer churn probability, and analyze customer retention risks.
@@ -11,36 +12,39 @@ Customer churn occurs when customers discontinue a company's services. Predictin
 
 This project uses the IBM Telco Customer Churn dataset to build and compare multiple machine learning models and provide an interactive prediction dashboard using Streamlit.
 
-## Dashboard Screenshots
+---
 
 ## Dashboard Screenshots
 
-### 1. Dashboard Overview
+### 1. Customer Intelligence Dashboard
 ![Dashboard Overview](screenshots/1.PNG)
 
-### 2. Customer Analytics
-![Customer Analytics](screenshots/2.PNG)
+### 2. Model Performance
+![Model Performance](screenshots/2.PNG)
 
-### 3. Model Performance
-![Model Performance](screenshots/3.PNG)
+### 3. Confusion Matrix & Performance Profile
+![Confusion Matrix](screenshots/3.PNG)
 
 ### 4. Model Comparison
 ![Model Comparison](screenshots/4.PNG)
 
-### 5. Customer Churn Prediction
+### 5. Customer Churn Prediction & Distribution
 ![Customer Churn Prediction](screenshots/5.PNG)
 
-### 6. Churn Probability
-![Churn Probability](screenshots/6.PNG)
+### 6. Model Selection & Personal Information Inputs
+![Model Selection](screenshots/6.PNG)
 
-### 7. Prediction Results
-![Prediction Results](screenshots/7.PNG)
+### 7. Service & Billing Information Inputs
+![Service Information](screenshots/7.PNG)
 
-### 8. Prediction History
-![Prediction History](screenshots/8.PNG)
+### 8. About This Project
+![About Project](screenshots/8.PNG)
 
-### 9. Model Information
-![Model Information](screenshots/9.PNG)
+### 9. Project Information
+![Project Information](screenshots/9.PNG)
+
+---
+
 ## Key Features
 
 - **Customer Churn Prediction:** Estimate the probability that a customer will churn.
@@ -89,33 +93,34 @@ The dataset contains 7,043 customer records and information about:
 ## Project Architecture
 
 ```text
-customer-churn-prediction/
+Customer-Churn/
 │
 ├── app.py
+├── README.md
+├── requirements.txt
+│
+├── screenshots/
+│   ├── 1.PNG
+│   ├── 2.PNG
+│   ├── 3.PNG
+│   ├── 4.PNG
+│   ├── 5.PNG
+│   ├── 6.PNG
+│   ├── 7.PNG
+│   ├── 8.PNG
+│   └── 9.PNG
 │
 ├── data/
 │   ├── raw/
 │   └── processed/
 │
 ├── models/
-│   ├── logistic_regression.pkl
-│   ├── random_forest.pkl
-│   ├── gradient_boosting.pkl
-│   ├── xgboost.pkl
-│   ├── best_model.pkl
-│   └── decision_thresholds.json
 │
 ├── reports/
-│   ├── model_comparison.csv
-│   ├── test_metrics.csv
-│   └── confusion_matrices.json
 │
 ├── src/
-│   ├── pipeline.py
-│   ├── train.py
-│   └── evaluation.py
 │
-└── README.md
+└── tests/
 ```
 
 ## Installation and Setup
@@ -123,8 +128,8 @@ customer-churn-prediction/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd customer-churn-prediction
+git clone https://github.com/tusharrkabadi1/Customer-Churn.git
+cd Customer-Churn
 ```
 
 ### 2. Create a virtual environment
@@ -142,7 +147,7 @@ Activate it on Windows:
 ### 3. Install dependencies
 
 ```bash
-pip install pandas numpy scikit-learn matplotlib streamlit joblib xgboost
+pip install -r requirements.txt
 ```
 
 ### 4. Train the models
@@ -191,7 +196,6 @@ Individual decision thresholds are optimized using validation data.
 - Supervised machine learning
 - Classification algorithms
 - Model comparison and evaluation
-- Hyperparameter configuration
 - Decision threshold optimization
 - Interactive dashboard development
 - Python application development
