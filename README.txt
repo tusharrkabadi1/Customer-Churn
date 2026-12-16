@@ -13,32 +13,34 @@ This project uses the IBM Telco Customer Churn dataset to build and compare mult
 
 ## Dashboard Screenshots
 
+## Dashboard Screenshots
+
 ### 1. Dashboard Overview
-![Dashboard Overview](screenshots/1.png)
+![Dashboard Overview](screenshots/1.PNG)
 
 ### 2. Customer Analytics
-![Customer Analytics](screenshots/2.png)
+![Customer Analytics](screenshots/2.PNG)
 
 ### 3. Model Performance
-![Model Performance](screenshots/3.png)
+![Model Performance](screenshots/3.PNG)
 
 ### 4. Model Comparison
-![Model Comparison](screenshots/4.png)
+![Model Comparison](screenshots/4.PNG)
 
 ### 5. Customer Churn Prediction
-![Customer Churn Prediction](screenshots/5.png)
+![Customer Churn Prediction](screenshots/5.PNG)
 
 ### 6. Churn Probability
-![Churn Probability](screenshots/6.png)
+![Churn Probability](screenshots/6.PNG)
 
 ### 7. Prediction Results
-![Prediction Results](screenshots/7.png)
+![Prediction Results](screenshots/7.PNG)
 
 ### 8. Prediction History
-![Prediction History](screenshots/8.png)
+![Prediction History](screenshots/8.PNG)
 
 ### 9. Model Information
-![Model Information](screenshots/9.png)
+![Model Information](screenshots/9.PNG)
 ## Key Features
 
 - **Customer Churn Prediction:** Estimate the probability that a customer will churn.
